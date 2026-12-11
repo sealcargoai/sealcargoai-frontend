@@ -3,8 +3,8 @@
 // Screen 3: the goods (description, technical sheet, photos, origin). Screen 4: the preliminary inciso with
 // its technical justification, the general and preferential DAI, the probable permits and the entity.
 import { useEffect, useRef, useState } from "react";
-import { useNavigate } from "react-router";
-import { FileText, ShieldCheck, Scale, Landmark, Upload, X, CheckCircle2, AlertTriangle, ChevronDown, Loader2, Calculator, MessageCircle, RotateCcw } from "lucide-react";
+import { useNavigate, useLocation } from "react-router";
+import { FileText, ShieldCheck, Scale, Landmark, Upload, X, CheckCircle2, AlertTriangle, ChevronDown, Loader2, Calculator, MessageCircle, RotateCcw, ArrowLeftCircle } from "lucide-react";
 import logo from "../../imports/seal-logo.webp";
 import { useLanguage } from "../context/LanguageContext";
 import { LanguageToggle } from "./LanguageToggle";
@@ -13,6 +13,7 @@ import { startVerification, confirmVerification, verifiedSessionFor } from "../.
 import { classify, classifyQuota, prepareFile, saveDutyForCase, MAX_FILES, type ClassificationResult, type UploadFile, type ClassifyError } from "../../utils/classification";
 import { currentCase, writeCaseTx } from "../../utils/caseStore";
 import { track } from "../../utils/funnel";
+import { devolverPartida } from "../../utils/riskApi";
 
 const SEAL_WHATSAPP = "50259964664";
 const ORIGINS: [string, string][] = [
@@ -41,6 +42,9 @@ export function TariffClassifier() {
   const { L, language } = useLanguage();
   const lang = language === "en" ? "en" : "es";
   const navigate = useNavigate();
+  // dic 2026: viene de la evaluación de riesgos de entrada (/riesgo-entrada) → puede devolver la partida
+  const desdeRiesgo = (useLocation().state as { desdeRiesgo?: boolean; volverA?: string } | null) || null;
+  const volverARiesgo = desdeRiesgo?.desdeRiesgo ? desdeRiesgo.volverA || "/riesgo-entrada" : "";
   const [step, setStep] = useState<Step>("intro");
   const top = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -576,6 +580,17 @@ export function TariffClassifier() {
 
           <div className={`${card} space-y-3`}>
             <h3 className="text-lg font-semibold text-[#0B3C5D]">{L("Siguiente paso", "Next step")}</h3>
+            {volverARiesgo && (
+              <button
+                className={primary}
+                onClick={() => {
+                  devolverPartida({ inciso: result.inciso, descripcion: (result.descripcion || "").slice(0, 300), caso: result.caso || null });
+                  navigate(volverARiesgo, { state: { desdeClasificador: true } });
+                }}
+              >
+                <ArrowLeftCircle className="w-4 h-4" /> Usar esta partida en mi evaluación de riesgos
+              </button>
+            )}
             {result.dai.aplicable !== null && (
               dutySaved ? (
                 <div className="flex flex-wrap items-center gap-3">

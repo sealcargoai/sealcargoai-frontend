@@ -21,6 +21,9 @@ export const router = createBrowserRouter([
       { path: "risk", lazy: () => import("./components/RiskCompliance").then((m) => ({ Component: m.RiskCompliance })) },
       // 20-11: tariff classifier (lead magnet): inciso, DAI general and preferential, permits
       { path: "clasificador", lazy: () => import("./components/TariffClassifier").then((m) => ({ Component: m.TariffClassifier })) },
+      // dic 2026: SEAL Market Entry Risk Intelligence (módulo aparte; /risk sigue igual)
+      { path: "riesgo-entrada", lazy: () => import("./components/RiskEntry").then((m) => ({ Component: m.RiskEntry })) },
+      { path: "riesgo-entrada/ejemplo", lazy: () => import("./components/RiskEntry").then((m) => ({ Component: m.RiskEntryExample })) },
       { path: "report", lazy: () => import("./components/FinalCTA").then((m) => ({ Component: m.FinalCTA })) },
       { path: "*", Component: NotFound },
     ],
