@@ -1,0 +1,1189 @@
+{
+ "id": "EJEMPLO",
+ "empresa": "Maquinaria Ibérica Demo, S.L. — EJEMPLO FICTICIO",
+ "ejemplo": true,
+ "modalidad": "preliminar",
+ "advertencia": "Diagnóstico preliminar generado automáticamente a partir de sus respuestas; no ha sido revisado por un consultor SEAL. Los requisitos marcados «Por confirmar» aún no tienen una fuente normativa validada por SEAL. SEAL acompaña a su equipo legal y no sustituye asesoría legal. Este diagnóstico no garantiza plazos, costos ni resultados.",
+ "tipoMercancia": "maquinaria",
+ "partida": null,
+ "actualizada": "2026-12-10T00:00:00.000Z",
+ "version": 1,
+ "catalogo": "2026-12-10",
+ "avance": {
+  "respondidas": 24,
+  "total": 24
+ },
+ "resumen": {
+  "indiceGeneral": 35,
+  "totalRiesgos": 16,
+  "porBanda": {
+   "critico": 0,
+   "alto": 9,
+   "moderado": 2,
+   "bajo": 5
+  },
+  "mapaCalor": [
+   [
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    4,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    5,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "pilares": [
+   {
+    "id": "permisos",
+    "nombre": "Permisos y registros",
+    "riesgos": 3,
+    "indice": 33,
+    "inherenteTotal": 35,
+    "residualTotal": 25,
+    "controlados": 1
+   },
+   {
+    "id": "aduanas",
+    "nombre": "Aduanas y cumplimiento",
+    "riesgos": 4,
+    "indice": 38,
+    "inherenteTotal": 48,
+    "residualTotal": 38,
+    "controlados": 0
+   },
+   {
+    "id": "inventarios",
+    "nombre": "Inventarios y almacenaje",
+    "riesgos": 2,
+    "indice": 16,
+    "inherenteTotal": 14,
+    "residualTotal": 8,
+    "controlados": 1
+   },
+   {
+    "id": "transporte",
+    "nombre": "Transporte y cadena de suministro",
+    "riesgos": 3,
+    "indice": 33,
+    "inherenteTotal": 29,
+    "residualTotal": 25,
+    "controlados": 0
+   },
+   {
+    "id": "sistemas",
+    "nombre": "Sistemas y datos",
+    "riesgos": 1,
+    "indice": 56,
+    "inherenteTotal": 16,
+    "residualTotal": 14,
+    "controlados": 0
+   },
+   {
+    "id": "continuidad",
+    "nombre": "Continuidad del negocio",
+    "riesgos": 3,
+    "indice": 37,
+    "inherenteTotal": 32,
+    "residualTotal": 28,
+    "controlados": 1
+   }
+  ]
+ },
+ "riesgos": [
+  {
+   "id": "r_estructura",
+   "pilar": "permisos",
+   "titulo": "Estructura de operación no definida",
+   "descripcion": "Sin definir quién será el importador y quién facturará, no se pueden iniciar las inscripciones ni planificar el primer embarque.",
+   "horizonte": "30",
+   "calificacion": {
+    "probabilidad": 2,
+    "dimensiones": {
+     "financiero": 3,
+     "operativo": 4,
+     "regulatorio": 4,
+     "reputacional": 2
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "operativo",
+     "regulatorio"
+    ],
+    "inherente": 8,
+    "bandaInherente": "moderado",
+    "madurez": 4,
+    "reduccionPct": 50,
+    "residual": 4,
+    "residualAjustado": false,
+    "bandaResidual": "bajo",
+    "controlado": true,
+    "urgencia": "30"
+   },
+   "requisito": {
+    "texto": "Contar con una entidad inscrita en Guatemala que actúe como importador y emita facturas",
+    "estado": "por_confirmar",
+    "etiqueta": "Por confirmar",
+    "citas": []
+   },
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Cómo operará su empresa en Guatemala? — A través de un distribuidor o importador local",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Definir con su equipo legal la figura (sociedad, sucursal o distribuidor) antes de cotizar el primer embarque."
+    }
+   ],
+   "fuente": "Por confirmar",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_registro_importador",
+   "pilar": "permisos",
+   "titulo": "Inscripción como importador pendiente",
+   "descripcion": "La empresa no puede declarar importaciones a su nombre mientras no esté inscrita en el Registro de Importadores.",
+   "horizonte": "30",
+   "calificacion": {
+    "probabilidad": 3,
+    "dimensiones": {
+     "financiero": 3,
+     "operativo": 5,
+     "regulatorio": 4,
+     "reputacional": 2
+    },
+    "impacto": 5,
+    "dimensionDominante": [
+     "operativo"
+    ],
+    "inherente": 15,
+    "bandaInherente": "alto",
+    "madurez": 3,
+    "reduccionPct": 30,
+    "residual": 11,
+    "residualAjustado": false,
+    "bandaResidual": "alto",
+    "controlado": false,
+    "urgencia": "30"
+   },
+   "requisito": {
+    "texto": "Inscribirse en el Registro de Importadores de la SAT",
+    "estado": "por_confirmar",
+    "etiqueta": "Por confirmar",
+    "citas": []
+   },
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿La empresa que importará ya está inscrita en el Registro de Importadores de la SAT? — En trámite",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Iniciar la inscripción en cuanto exista la entidad local; SEAL puede acompañar la preparación del expediente."
+    }
+   ],
+   "fuente": "Por confirmar",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_maquinaria_usada",
+   "pilar": "permisos",
+   "titulo": "Importación de maquinaria usada",
+   "descripcion": "La maquinaria usada requiere sustentar estado, año y valor; sin eso, la aduana puede cuestionar la declaración.",
+   "horizonte": "30",
+   "calificacion": {
+    "probabilidad": 3,
+    "dimensiones": {
+     "financiero": 4,
+     "operativo": 3,
+     "regulatorio": 4,
+     "reputacional": 2
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "financiero",
+     "regulatorio"
+    ],
+    "inherente": 12,
+    "bandaInherente": "alto",
+    "madurez": 2,
+    "reduccionPct": 15,
+    "residual": 10,
+    "residualAjustado": false,
+    "bandaResidual": "alto",
+    "controlado": false,
+    "urgencia": "30"
+   },
+   "requisito": null,
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿La maquinaria es nueva o usada? — Ambas",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Tiene factura comercial, contrato o lista de precios que respalde el valor que declarará? — En parte",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Ya tiene agente aduanero o agencia que gestione sus despachos en Guatemala? — No",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Reunir fotos, año de fabricación y documentos de compra de cada equipo usado antes del embarque."
+    }
+   ],
+   "fuente": "Por confirmar",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_clasificacion",
+   "pilar": "aduanas",
+   "titulo": "Clasificación arancelaria sin confirmar",
+   "descripcion": "Una partida equivocada cambia los impuestos y los permisos, y puede terminar en ajustes y multas de la SAT.",
+   "horizonte": "30",
+   "calificacion": {
+    "probabilidad": 3,
+    "dimensiones": {
+     "financiero": 4,
+     "operativo": 3,
+     "regulatorio": 4,
+     "reputacional": 2
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "financiero",
+     "regulatorio"
+    ],
+    "inherente": 12,
+    "bandaInherente": "alto",
+    "madurez": 2,
+    "reduccionPct": 15,
+    "residual": 10,
+    "residualAjustado": false,
+    "bandaResidual": "alto",
+    "controlado": false,
+    "urgencia": "30"
+   },
+   "requisito": {
+    "texto": "Declarar la mercancía en el inciso arancelario que le corresponde",
+    "estado": "por_confirmar",
+    "etiqueta": "Por confirmar",
+    "citas": []
+   },
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Conoce la partida arancelaria (inciso SAC) de su mercancía? — Sí, es una estimación propia o del clasificador",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Ya tiene agente aduanero o agencia que gestione sus despachos en Guatemala? — No",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Contexto",
+     "documento": "Arancel Centroamericano Informatizado y estadísticas",
+     "nivel": "A · Oficial"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Confirmar la partida con un agente aduanero antes de cotizar precios de venta."
+    }
+   ],
+   "fuente": "Por confirmar",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_origen",
+   "pilar": "aduanas",
+   "titulo": "Origen y arancel preferencial",
+   "descripcion": "Sin prueba de origen válida se pierde el arancel preferencial aunque el país tenga tratado con Guatemala.",
+   "horizonte": "30",
+   "calificacion": {
+    "probabilidad": 4,
+    "dimensiones": {
+     "financiero": 4,
+     "operativo": 2,
+     "regulatorio": 3,
+     "reputacional": 1
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "financiero"
+    ],
+    "inherente": 16,
+    "bandaInherente": "alto",
+    "madurez": 2,
+    "reduccionPct": 15,
+    "residual": 14,
+    "residualAjustado": false,
+    "bandaResidual": "alto",
+    "controlado": false,
+    "urgencia": "30"
+   },
+   "requisito": {
+    "texto": "Presentar la prueba de origen que exige el tratado aplicable",
+    "estado": "por_confirmar",
+    "etiqueta": "Por confirmar",
+    "citas": []
+   },
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿De dónde viene la mercancía? — De un país con tratado comercial vigente con Guatemala",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿El proveedor puede emitir la prueba de origen (certificado o declaración) que pide el tratado? — No lo sé",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Contexto",
+     "documento": "World Integrated Trade Solution (WITS)",
+     "nivel": "B · Multilateral"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Pedir al proveedor el modelo de prueba de origen antes de cerrar la compra."
+    }
+   ],
+   "fuente": "Por confirmar",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_valoracion",
+   "pilar": "aduanas",
+   "titulo": "Valor en aduana sin respaldo",
+   "descripcion": "Si el valor declarado no está respaldado, la aduana puede ajustarlo y cobrar diferencias.",
+   "horizonte": "30",
+   "calificacion": {
+    "probabilidad": 4,
+    "dimensiones": {
+     "financiero": 4,
+     "operativo": 2,
+     "regulatorio": 4,
+     "reputacional": 2
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "financiero",
+     "regulatorio"
+    ],
+    "inherente": 16,
+    "bandaInherente": "alto",
+    "madurez": 3,
+    "reduccionPct": 30,
+    "residual": 11,
+    "residualAjustado": false,
+    "bandaResidual": "alto",
+    "controlado": false,
+    "urgencia": "30"
+   },
+   "requisito": {
+    "texto": "Declarar el valor en aduana conforme a las normas de valoración, con documentos que lo respalden",
+    "estado": "por_confirmar",
+    "etiqueta": "Por confirmar",
+    "citas": []
+   },
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿La maquinaria es nueva o usada? — Ambas",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Tiene factura comercial, contrato o lista de precios que respalde el valor que declarará? — En parte",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Ya tiene agente aduanero o agencia que gestione sus despachos en Guatemala? — No",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Armar desde el primer embarque un expediente de valor: contrato, factura y comprobantes de pago."
+    }
+   ],
+   "fuente": "Por confirmar",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_regimen",
+   "pilar": "aduanas",
+   "titulo": "Régimen aduanero por definir",
+   "descripcion": "Usar un régimen que no corresponde al uso real de la mercancía genera obligaciones o cobros no previstos.",
+   "horizonte": "30",
+   "calificacion": {
+    "probabilidad": 1,
+    "dimensiones": {
+     "financiero": 4,
+     "operativo": 3,
+     "regulatorio": 4,
+     "reputacional": 2
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "financiero",
+     "regulatorio"
+    ],
+    "inherente": 4,
+    "bandaInherente": "bajo",
+    "madurez": 3,
+    "reduccionPct": 30,
+    "residual": 3,
+    "residualAjustado": false,
+    "bandaResidual": "bajo",
+    "controlado": false,
+    "urgencia": "30"
+   },
+   "requisito": {
+    "texto": "Cumplir las obligaciones del régimen aduanero que se elija",
+    "estado": "por_confirmar",
+    "etiqueta": "Por confirmar",
+    "citas": []
+   },
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Qué régimen aduanero piensa usar? — Importación definitiva",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Ya tiene agente aduanero o agencia que gestione sus despachos en Guatemala? — No",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Definir el régimen con SEAL según el uso que tendrá la mercancía en Guatemala."
+    }
+   ],
+   "fuente": "Por confirmar",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_almacenaje",
+   "pilar": "inventarios",
+   "titulo": "Almacenaje en destino no definido",
+   "descripcion": "Sin bodega definida, la carga puede quedarse en puerto generando cobros y atrasos.",
+   "horizonte": "60",
+   "calificacion": {
+    "probabilidad": 2,
+    "dimensiones": {
+     "financiero": 3,
+     "operativo": 4,
+     "regulatorio": 2,
+     "reputacional": 2
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "operativo"
+    ],
+    "inherente": 8,
+    "bandaInherente": "moderado",
+    "madurez": 4,
+    "reduccionPct": 50,
+    "residual": 4,
+    "residualAjustado": false,
+    "bandaResidual": "bajo",
+    "controlado": true,
+    "urgencia": "60"
+   },
+   "requisito": null,
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Dónde guardará la mercancía al llegar a Guatemala? — En bodega de un tercero (operador logístico)",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Contexto",
+     "documento": "Informe Estadístico Portuario",
+     "nivel": "A · Oficial"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Cerrar la bodega o el operador logístico antes del primer embarque."
+    }
+   ],
+   "fuente": "Contexto: C-04",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_control_inventario",
+   "pilar": "inventarios",
+   "titulo": "Trazabilidad de inventario",
+   "descripcion": "Sin control por lote, serie o vencimiento es difícil responder a la aduana, a reclamos o a un retiro de producto.",
+   "horizonte": "90",
+   "calificacion": {
+    "probabilidad": 2,
+    "dimensiones": {
+     "financiero": 3,
+     "operativo": 3,
+     "regulatorio": 3,
+     "reputacional": 3
+    },
+    "impacto": 3,
+    "dimensionDominante": [
+     "financiero",
+     "operativo",
+     "regulatorio",
+     "reputacional"
+    ],
+    "inherente": 6,
+    "bandaInherente": "moderado",
+    "madurez": 3,
+    "reduccionPct": 30,
+    "residual": 4,
+    "residualAjustado": false,
+    "bandaResidual": "bajo",
+    "controlado": false,
+    "urgencia": "90"
+   },
+   "requisito": null,
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Lleva control de inventario por lote, número de serie o fecha de vencimiento? — En parte",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Piensa acogerse a un régimen de incentivos (maquila, zona franca o ZOLIC)? — No",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Definir cómo registrará lote, serie o vencimiento desde la recepción."
+    }
+   ],
+   "fuente": "Inferencia SEAL",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_puerto",
+   "pilar": "transporte",
+   "titulo": "Tiempos y congestión en la ruta de entrada",
+   "descripcion": "La ruta de entrada afecta tiempos de tránsito, congestión portuaria y costo de traslado interno.",
+   "horizonte": "60",
+   "calificacion": {
+    "probabilidad": 3,
+    "dimensiones": {
+     "financiero": 3,
+     "operativo": 4,
+     "regulatorio": 1,
+     "reputacional": 2
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "operativo"
+    ],
+    "inherente": 12,
+    "bandaInherente": "alto",
+    "madurez": 2,
+    "reduccionPct": 15,
+    "residual": 10,
+    "residualAjustado": false,
+    "bandaResidual": "alto",
+    "controlado": false,
+    "urgencia": "60"
+   },
+   "requisito": null,
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Por dónde entrará principalmente la carga? — Puerto del Atlántico (Santo Tomás de Castilla o Puerto Barrios)",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Con qué frecuencia importará? — Mensual",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Contexto",
+     "documento": "Informe Estadístico Portuario",
+     "nivel": "A · Oficial"
+    },
+    {
+     "etiqueta": "Contexto",
+     "documento": "Logistics Performance Index (LPI)",
+     "nivel": "B · Multilateral"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Comparar con SEAL la ruta principal y una alterna antes de fijar fechas de venta."
+    }
+   ],
+   "fuente": "Contexto: C-04, C-09",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_incoterm",
+   "pilar": "transporte",
+   "titulo": "Responsabilidades del Incoterm",
+   "descripcion": "Un Incoterm mal entendido deja tramos sin responsable, sin seguro o con costos que no se presupuestaron.",
+   "horizonte": "30",
+   "calificacion": {
+    "probabilidad": 3,
+    "dimensiones": {
+     "financiero": 3,
+     "operativo": 3,
+     "regulatorio": 2,
+     "reputacional": 1
+    },
+    "impacto": 3,
+    "dimensionDominante": [
+     "financiero",
+     "operativo"
+    ],
+    "inherente": 9,
+    "bandaInherente": "moderado",
+    "madurez": 2,
+    "reduccionPct": 15,
+    "residual": 8,
+    "residualAjustado": false,
+    "bandaResidual": "moderado",
+    "controlado": false,
+    "urgencia": "30"
+   },
+   "requisito": null,
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Qué Incoterm negoció con el proveedor? — CIF o CFR (el proveedor contrata el flete)",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Revisar con SEAL qué cubre su Incoterm y qué tramo queda por su cuenta."
+    }
+   ],
+   "fuente": "Inferencia SEAL",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_seguro",
+   "pilar": "transporte",
+   "titulo": "Carga sin seguro completo",
+   "descripcion": "Una pérdida o daño en tránsito sin seguro la absorbe la empresa.",
+   "horizonte": "30",
+   "calificacion": {
+    "probabilidad": 2,
+    "dimensiones": {
+     "financiero": 4,
+     "operativo": 3,
+     "regulatorio": 1,
+     "reputacional": 2
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "financiero"
+    ],
+    "inherente": 8,
+    "bandaInherente": "moderado",
+    "madurez": 2,
+    "reduccionPct": 15,
+    "residual": 7,
+    "residualAjustado": false,
+    "bandaResidual": "moderado",
+    "controlado": false,
+    "urgencia": "30"
+   },
+   "requisito": null,
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿La carga viaja asegurada de punto de origen a destino final? — En parte",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Asegurar la carga de punto de origen a destino final."
+    }
+   ],
+   "fuente": "Inferencia SEAL",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_documental",
+   "pilar": "sistemas",
+   "titulo": "Expediente de importación incompleto",
+   "descripcion": "Sin expediente completo de cada importación es difícil sustentar lo declarado si la SAT lo revisa después.",
+   "horizonte": "90",
+   "calificacion": {
+    "probabilidad": 4,
+    "dimensiones": {
+     "financiero": 3,
+     "operativo": 2,
+     "regulatorio": 4,
+     "reputacional": 2
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "regulatorio"
+    ],
+    "inherente": 16,
+    "bandaInherente": "alto",
+    "madurez": 2,
+    "reduccionPct": 15,
+    "residual": 14,
+    "residualAjustado": false,
+    "bandaResidual": "alto",
+    "controlado": false,
+    "urgencia": "90"
+   },
+   "requisito": {
+    "texto": "Conservar la documentación de cada importación durante el plazo que fija la normativa aduanera",
+    "estado": "por_confirmar",
+    "etiqueta": "Por confirmar",
+    "citas": []
+   },
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Con qué frecuencia importará? — Mensual",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Tiene definido quién guarda y respalda la documentación de cada importación (DUCA, facturas, permisos)? — No",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Definir un expediente digital por importación (DUCA, factura, transporte, permisos, pagos)."
+    }
+   ],
+   "fuente": "Por confirmar",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_dependencia_proveedor",
+   "pilar": "continuidad",
+   "titulo": "Dependencia de un solo proveedor",
+   "descripcion": "Depender de un solo proveedor concentra el riesgo de atrasos, cambios de precio o interrupciones.",
+   "horizonte": "90",
+   "calificacion": {
+    "probabilidad": 2,
+    "dimensiones": {
+     "financiero": 3,
+     "operativo": 4,
+     "regulatorio": 1,
+     "reputacional": 2
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "operativo"
+    ],
+    "inherente": 8,
+    "bandaInherente": "moderado",
+    "madurez": 4,
+    "reduccionPct": 50,
+    "residual": 4,
+    "residualAjustado": false,
+    "bandaResidual": "bajo",
+    "controlado": true,
+    "urgencia": "90"
+   },
+   "requisito": null,
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Con qué frecuencia importará? — Mensual",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Depende de un solo proveedor para su producto principal? — No",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Identificar al menos un proveedor alterno para el producto principal."
+    }
+   ],
+   "fuente": "Inferencia SEAL",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_amenazas",
+   "pilar": "continuidad",
+   "titulo": "Exposición a amenazas naturales",
+   "descripcion": "Algunas zonas del país tienen amenazas naturales documentadas que pueden interrumpir la operación o la ruta.",
+   "horizonte": "90",
+   "calificacion": {
+    "probabilidad": 3,
+    "dimensiones": {
+     "financiero": 4,
+     "operativo": 4,
+     "regulatorio": 1,
+     "reputacional": 2
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "financiero",
+     "operativo"
+    ],
+    "inherente": 12,
+    "bandaInherente": "alto",
+    "madurez": 1,
+    "reduccionPct": 0,
+    "residual": 12,
+    "residualAjustado": false,
+    "bandaResidual": "alto",
+    "controlado": false,
+    "urgencia": "90"
+   },
+   "requisito": null,
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Revisó si la ubicación de su bodega u operación está expuesta a amenazas naturales (inundación, sismo, actividad volcánica)? — No lo sé",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Contexto",
+     "documento": "Mapas de amenaza",
+     "nivel": "A · Oficial"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Revisar la ubicación de la bodega en los mapas de amenaza antes de firmar el arrendamiento."
+    }
+   ],
+   "fuente": "Contexto: C-05",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  },
+  {
+   "id": "r_contingencia",
+   "pilar": "continuidad",
+   "titulo": "Sin plan ante retenciones o atrasos",
+   "descripcion": "Un embarque retenido o atrasado sin plan puede detener ventas o producción.",
+   "horizonte": "90",
+   "calificacion": {
+    "probabilidad": 3,
+    "dimensiones": {
+     "financiero": 3,
+     "operativo": 4,
+     "regulatorio": 2,
+     "reputacional": 3
+    },
+    "impacto": 4,
+    "dimensionDominante": [
+     "operativo"
+    ],
+    "inherente": 12,
+    "bandaInherente": "alto",
+    "madurez": 1,
+    "reduccionPct": 0,
+    "residual": 12,
+    "residualAjustado": false,
+    "bandaResidual": "alto",
+    "controlado": false,
+    "urgencia": "90"
+   },
+   "requisito": null,
+   "sustentos": [
+    {
+     "etiqueta": "Declaración del cliente",
+     "texto": "¿Tiene plan de contingencia si un embarque se retiene o se atrasa? — No",
+     "fecha": "2026-12-10",
+     "responsable": "Gerente de exportación (ejemplo)"
+    },
+    {
+     "etiqueta": "Contexto",
+     "documento": "Logistics Performance Index (LPI)",
+     "nivel": "B · Multilateral"
+    },
+    {
+     "etiqueta": "Inferencia SEAL",
+     "texto": "Calificación preliminar automática con el SEAL Market Entry Risk Framework a partir de las respuestas."
+    },
+    {
+     "etiqueta": "Recomendación SEAL",
+     "texto": "Definir inventario de seguridad y a quién llamar si un embarque se retiene."
+    }
+   ],
+   "fuente": "Contexto: C-09",
+   "preguntasSinResponder": 0,
+   "fuenteEnRevision": false
+  }
+ ],
+ "plan": {
+  "30": [
+   {
+    "riesgo": "r_origen",
+    "titulo": "Origen y arancel preferencial",
+    "accion": "Pedir al proveedor el modelo de prueba de origen antes de cerrar la compra.",
+    "banda": "alto"
+   },
+   {
+    "riesgo": "r_registro_importador",
+    "titulo": "Inscripción como importador pendiente",
+    "accion": "Iniciar la inscripción en cuanto exista la entidad local; SEAL puede acompañar la preparación del expediente.",
+    "banda": "alto"
+   },
+   {
+    "riesgo": "r_valoracion",
+    "titulo": "Valor en aduana sin respaldo",
+    "accion": "Armar desde el primer embarque un expediente de valor: contrato, factura y comprobantes de pago.",
+    "banda": "alto"
+   },
+   {
+    "riesgo": "r_maquinaria_usada",
+    "titulo": "Importación de maquinaria usada",
+    "accion": "Reunir fotos, año de fabricación y documentos de compra de cada equipo usado antes del embarque.",
+    "banda": "alto"
+   },
+   {
+    "riesgo": "r_clasificacion",
+    "titulo": "Clasificación arancelaria sin confirmar",
+    "accion": "Confirmar la partida con un agente aduanero antes de cotizar precios de venta.",
+    "banda": "alto"
+   },
+   {
+    "riesgo": "r_incoterm",
+    "titulo": "Responsabilidades del Incoterm",
+    "accion": "Revisar con SEAL qué cubre su Incoterm y qué tramo queda por su cuenta.",
+    "banda": "moderado"
+   },
+   {
+    "riesgo": "r_seguro",
+    "titulo": "Carga sin seguro completo",
+    "accion": "Asegurar la carga de punto de origen a destino final.",
+    "banda": "moderado"
+   },
+   {
+    "riesgo": "r_regimen",
+    "titulo": "Régimen aduanero por definir",
+    "accion": "Definir el régimen con SEAL según el uso que tendrá la mercancía en Guatemala.",
+    "banda": "bajo"
+   }
+  ],
+  "60": [
+   {
+    "riesgo": "r_puerto",
+    "titulo": "Tiempos y congestión en la ruta de entrada",
+    "accion": "Comparar con SEAL la ruta principal y una alterna antes de fijar fechas de venta.",
+    "banda": "alto"
+   }
+  ],
+  "90": [
+   {
+    "riesgo": "r_documental",
+    "titulo": "Expediente de importación incompleto",
+    "accion": "Definir un expediente digital por importación (DUCA, factura, transporte, permisos, pagos).",
+    "banda": "alto"
+   },
+   {
+    "riesgo": "r_amenazas",
+    "titulo": "Exposición a amenazas naturales",
+    "accion": "Revisar la ubicación de la bodega en los mapas de amenaza antes de firmar el arrendamiento.",
+    "banda": "alto"
+   },
+   {
+    "riesgo": "r_contingencia",
+    "titulo": "Sin plan ante retenciones o atrasos",
+    "accion": "Definir inventario de seguridad y a quién llamar si un embarque se retiene.",
+    "banda": "alto"
+   },
+   {
+    "riesgo": "r_control_inventario",
+    "titulo": "Trazabilidad de inventario",
+    "accion": "Definir cómo registrará lote, serie o vencimiento desde la recepción.",
+    "banda": "bajo"
+   }
+  ]
+ },
+ "anexoFuentes": [
+  {
+   "id": "C-01",
+   "tipo": "Contexto",
+   "institucion": "SIECA",
+   "documento": "Arancel Centroamericano Informatizado y estadísticas",
+   "nivel": "A · Oficial",
+   "enlace": null,
+   "edicion": null,
+   "estado": null
+  },
+  {
+   "id": "C-04",
+   "tipo": "Contexto",
+   "institucion": "CPN",
+   "documento": "Informe Estadístico Portuario",
+   "nivel": "A · Oficial",
+   "enlace": null,
+   "edicion": "2025",
+   "estado": null
+  },
+  {
+   "id": "C-05",
+   "tipo": "Contexto",
+   "institucion": "CONRED / INSIVUMEH",
+   "documento": "Mapas de amenaza",
+   "nivel": "A · Oficial",
+   "enlace": null,
+   "edicion": null,
+   "estado": null
+  },
+  {
+   "id": "C-08",
+   "tipo": "Contexto",
+   "institucion": "Banco Mundial",
+   "documento": "World Integrated Trade Solution (WITS)",
+   "nivel": "B · Multilateral",
+   "enlace": null,
+   "edicion": null,
+   "estado": null
+  },
+  {
+   "id": "C-09",
+   "tipo": "Contexto",
+   "institucion": "Banco Mundial",
+   "documento": "Logistics Performance Index (LPI)",
+   "nivel": "B · Multilateral",
+   "enlace": null,
+   "edicion": "2023",
+   "estado": null
+  }
+ ]
+}
